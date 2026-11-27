@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CT POOL | Discover CT Pool</title>
+
+    <meta name="description" content="Discover CT Pool through my personal referral link.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #101216;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #191d24;
+            padding: 25px 15px;
+            text-align: center;
+            border-bottom: 1px solid #303640;
+        }
+
+        .logo {
+            color: #42b5ff;
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            color: #aab4c0;
+            margin-top: 5px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .hero {
+            background: linear-gradient(
+                145deg,
+                #1c2938,
+                #191d24
+            );
+            padding: 65px 20px;
+            text-align: center;
+            border-radius: 16px;
+            border: 1px solid #283c50;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #bdc8d4;
+            max-width: 550px;
+            margin: 0 auto 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #159de9;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #087fc4;
+            transform: translateY(-2px);
+        }
+
+        .section {
+            margin-top: 45px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .section-description {
+            color: #9ba8b6;
+            margin-bottom: 25px;
+        }
+
+        .ads {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .ad-card {
+            background: #191d24;
+            border: 1px solid #303640;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .ad-card img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .ad-card a:first-child {
+            display: block;
+        }
+
+        .disclosure {
+            color: #77818d;
+            font-size: 12px;
+            margin-top: 25px;
+        }
+
+        footer {
+            margin-top: 65px;
+            background: #191d24;
+            border-top: 1px solid #303640;
+            padding: 30px 15px;
+            text-align: center;
+            color: #8994a0;
+        }
+
+        footer a {
+            color: #42b5ff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 34px;
+            }
+
+            .hero {
+                padding: 45px 18px;
+            }
+
+            .hero h2 {
+                font-size: 29px;
+            }
+
+            .ad-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CT POOL</div>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <main>
+
+        <!-- Welcome section -->
+
+        <section class="hero">
+            <h2>Discover CT Pool</h2>
+
+            <p>
+                Explore the CT Pool platform.
+                Visit through my personal referral
+                link and discover more.
+            </p>
+
+            <a
+                class="button"
+                href="https://ctpool.net/?aid=50045286"
+                target="_blank"
+                rel="noopener noreferrer">
+                Visit CT Pool →
+            </a>
+        </section>
+
+        <!-- Advertisement section -->
+
+        <section class="section">
+
+            <h2>Explore CT Pool</h2>
+
+            <p class="section-description">
+                Check out the promotional advertisements below.
+            </p>
+
+            <div class="ads">
+
+                <!-- Vertical advertisement -->
+
+                <div class="ad-card">
+
+                    <a
+                        href="https://ctpool.net/?aid=50045286"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img
+                            src="https://cdn.cryptobrowser.store/media/pb/127/b28040b3f7674f1f8f2077b5587b1555.jpg"
+                            srcset="https://cdn.cryptobrowser.store/media/pb/127/34df24c0df4c4561972441a1e3d435fd.jpg 2x"
+                            alt="CT Pool vertical advertisement"
+                            width="120"
+                            height="600">
+
+                    </a>
+
+                    <a
+                        class="button"
+                        href="https://ctpool.net/?aid=50045286"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Visit CT Pool
+                    </a>
+
+                </div>
+
+                <!-- 300 x 250 advertisement -->
+
+                <div class="ad-card" id="ctab_ad">
+
+                    <script>
+                        const link = document.createElement('a');
+                        const linkImg = document.createElement('img');
+
+                        link.href = 'https://ctpool.net/?aid=50045286';
+
+                        link.target = '_blank';
+                        link.rel = 'noopener noreferrer';
+
+                        linkImg.src =
+                            'https://cdn.cryptobrowser.store/media/pb/127/b28040b3f7674f1f8f2077b5587b1555.jpg';
+
+                        linkImg.srcset =
+                            'https://cdn.cryptobrowser.store/media/pb/127/34df24c0df4c4561972441a1e3d435fd.jpg 2x';
+
+                        linkImg.alt = 'CT Pool advertisement';
+                        linkImg.width = 300;
+                        linkImg.height = 250;
+
+                        link.appendChild(linkImg);
+
+                        document.getElementById('ctab_ad')
+                            .appendChild(link);
+                    </script>
+
+                    <a
+                        class="button"
+                        href="https://ctpool.net/?aid=50045286"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Get Started →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <p class="disclosure">
+                Disclosure: This website contains referral links.
+                I may receive referral benefits from qualifying activity.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>Personal Website | CT POOL</p>
+
+        <p style="margin-top: 8px; font-size: 12px;">
+            This is an independent promotional website
+            and is not an official CT Pool website.
+        </p>
+
+    </footer>
+
+</body>
+</html>
